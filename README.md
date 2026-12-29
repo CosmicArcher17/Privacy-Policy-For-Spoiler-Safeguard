@@ -1,2 +1,2 @@
-# Privacy-Policy-For-Spoiler-Shield
-Privacy Policy of the Spoiler Shield extension
+# Privacy-Policy-For-Spoiler-Safeguard
+Privacy Policy of the Spoiler Safeguard extension
